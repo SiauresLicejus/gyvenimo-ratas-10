@@ -55,6 +55,14 @@ p+p{margin-top:14px}
 .by{font-size:15px;color:var(--muted);margin-top:3px}
 .by b{font-weight:600;color:var(--ink)}
 
+/* credits */
+.credits dl{border-top:1px solid var(--rule)}
+.credits dl>div{padding:14px 0;border-bottom:1px solid var(--rule)}
+.credits dt{font-size:14px;color:var(--muted)}
+.credits dd{font-size:18px;font-weight:600;letter-spacing:-.015em;line-height:1.35;margin-top:2px;color:var(--ink)}
+.credits dd+dd{margin-top:10px}
+.credits dd small{display:block;font-size:15px;font-weight:400;letter-spacing:0;color:var(--muted)}
+
 footer{padding:40px 0 calc(48px + env(safe-area-inset-bottom));border-top:1px solid var(--rule);
   display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
 .logo{width:150px;height:auto;color:var(--ink)}
@@ -99,6 +107,19 @@ footer small{font-size:13px;color:var(--muted);text-align:right}
       <li><span class="song">Liūtai miega</span><span class="by">Mokytojai</span></li>
       <li><span class="song">Ryšys</span></li>
     </ol>
+  </section>
+
+  <section class="credits">
+    <h2>Kūrybinė komanda</h2>
+    <dl>
+      <div><dt>Vedėjai</dt><dd>Tautrimas Madavas Vidugiris ir Liepa Vaitiekūnaitė<small>Kelrodės žvaigždės kl.</small></dd><dd>Liepa Drublionytė ir Urtė Grudzinskaitė<small>Baltųjų pelėdų kl.</small></dd><dd>Matas Markilevičius ir Baltramiejus Šermukšnis-Alešiūnas<small>Ledynų elnių kl.</small></dd><dd>Adomas Armonas<small>Mokytojas</small></dd></div>
+      <div><dt>Režisierė</dt><dd>Sigita Pikturnaitė Kamandulienė</dd></div>
+      <div><dt>Scenarijus</dt><dd>Sigita Pikturnaitė Kamandulienė ir Elena Augustinaitė-Baronė</dd></div>
+      <div><dt>Muzika</dt><dd>Elena Augustinaitė-Baronė</dd></div>
+      <div><dt>Choreografija</dt><dd>Živilė Urbonienė</dd></div>
+      <div><dt>Dirigentas</dt><dd>Vytautas Bertašius</dd></div>
+      <div><dt>Kostiumai</dt><dd>Giedrė Sunklodaitė, tėveliai ir vaikai</dd></div>
+    </dl>
   </section>
 
   <footer>
